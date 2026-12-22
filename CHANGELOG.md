@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.2.4 · unreleased
+## 0.2.4 · 2026-12-22
 
 Zword lays out ARM32 relocatable objects and kernel modules, reads more Apple kernel caches (split and merged prelinked kernels, Intel kernel collections, iOS 12 kernel wrappers, mixed arm64e.x1 filesets) and arm64e.x1 dyld caches, and exports a decompiled function as C (`decompile --emit-c`). ELF x86-64 pseudocode prints C++ names decoded in full, and sweeps of Mach-O arm64, raw ARM32 firmware, Windows ARM64, COFF objects and Mach-O x86-64 now give the same status and text as `decompile`. This release recovers more parameter and variable types on x86-64 and ARM, shows the value an ARM return hands back where the text left it out, serves browser-based agents over HTTP and lets reference index builds raise their bounds. See the [release notes](docs/release-0.2.4.md) for upgrading and measurements, and [pseudocode semantics](docs/pseudocode-semantics.md) for the analysis rules and their limits.
 
